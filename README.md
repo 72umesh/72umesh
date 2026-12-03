@@ -1,67 +1,44 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)I'm Umesh Kumar Pal
-=================================================================================================================================
+Hey, I'm Umesh Kumar Pal
 
 ![Profile Views](https://komarev.com/ghpvc/?username=72umesh&style=flat&color=blue)
 
-<h3>Frontend & Full-Stack Developer • React • Next.js • TypeScript • Open to Opportunities</h3>
-<p>
-    I build <strong>modern, responsive, interactive web applications</strong> from pixel-perfect UIs and interactive component libraries to full-stack features with Node.js, APIs, databases and smooth deployments.
+Frontend • Full-Stack • Product Engineering • UI/UX
+
+I build modern, responsive web applications - from clean UIs and interactive component libraries to full-stack features with Node.js, APIs, and production deployments.
+Passionate about practical tools, clean architecture, and continuous learning.
+
+### Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,html,css,bootstrap,figma,git,mysql,vite,postman,tailwind,typescript,nextjs" alt="Tech Stack" />
 </p>
-<p>
-    Currently open to <strong>Frontend</strong>, <strong>Full-Stack</strong>, <strong>UI</strong> and <strong>Software Engineer</strong> roles (remote / onsite / hybrid).
-</p>
 
-
-### 🔭 What I'm up to
-
-- Improving **SwiftFlow**, a privacy-first Chrome extension , refining UX, performance, and future features.
-- Strengthening backend fundamentals to grow toward full-stack development.
--  Deepening skills: **TypeScript**, **Next.js**, **Mongo DB** via side projects. 
-
-###  Skills & Tech Stack
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,scss,nodejs,express,mysql,git,github,figma" alt="Tech Stack" height="100"/>
-</p>
+### Key Highlights
+- Authored **22+ React coding challenges** at [NamasteDev](https://umeshpalportfolio.vercel.app/#experience) (16 published) - **62K+ views**, 9.5K+ attempts, 7.5K+ successful submissions
+- Product contributor at [Proof](https://proof.zeromaintenanceengineer.in/umeshpal8141) Platform - submitted structured reports, redesigned key UI sections, and completed paid design work
+- Multiple [open-source](https://umeshpalportfolio.vercel.app/#contribution) contributions (Hacktoberfest + independent) focused on UI, accessibility, and responsive design
 
 ###  Featured Projects
+**[NatureSnap + Go](https://nature-snap-go.vercel.app/)** - AI-powered outdoor mission app - React • Vite • Tailwind • Gemma • Node.js
 
-#### 1. **[SwiftFlow](https://umeshpalportfolio.vercel.app/#projects)** – Bookmark Manager Chrome Extension 
-- **Tech**: Vanilla JS (ES6+), Chrome APIs, HTML5/CSS3 (custom variables, Geist/Monrope fonts).
-- **Why it stands out**: Demonstrates product thinking, browser API mastery, performance focus, and privacy-first design.
+**[SwiftFlow](https://umeshpalportfolio.vercel.app/#projects)** - Chrome Extension for organizing & managing Bookmark- Vanilla JS • Chrome APIs • Custom CSS  
 
-#### 2. **[WidgetHub](https://72umesh.github.io/WidgetHub/#/)** – Interactive UI Component Library 
-- **Tech**: React, SCSS, Framer Motion, React Router.
-- **Impact**: Great for experimenting with animations, state management, and clean component architecture.
+**[TripWave](https://tripwave.vercel.app/)** - Travel booking website designed and developed from scratch  - Next.js • Tailwind CSS • UI/UX
 
-#### 3. **[Maharaja Restaurant](https://72umesh.github.io/Maharaja-Restaurant/)** – Responsive SPA Homepage
-- **Tech**: React, Styled Components.  
-- **Focus**: Pixel-perfect UI, animations, and mobile-first design.
+### GitHub Stats
+<p align="center">
+  <img height="160px" src="https://github-readme-stats.vercel.app/api?username=72umesh&show_icons=true&locale=en&title_color=f97316&text_color=ffffff&icon_color=0891b2&bg_color=000000" />
+  <img height="160px" src="https://github-readme-stats.vercel.app/api/top-langs?username=72umesh&layout=compact&title_color=f97316&text_color=ffffff&icon_color=0891b2&bg_color=000000" />
+</p>
 
-#### **More projects** on my [Portfolio](https://umeshpalportfolio.vercel.app/) (MovieList, TripWave, HealthCare Dashboard, etc.).
+### Let's Connect
 
-### Badges
+I'm open to **Frontend**, **Full-Stack**, **Software Engineer**, **Product Engineer**, and **Product Design** roles (Remote / Hybrid / Onsite).  
 
-<b>My GitHub Stats</b>
+Happy to chat about React / Next.js / TypeScript, product feedback, or potential collaborations.
 
-<div>
-<img align="left" height="170px" src="https://github-readme-stats.vercel.app/api?username=72umesh&show_icons=true&locale=en&title_color=f97316&text_color=ffffff&icon_color=0891b2&bg_color=000000" alt="72umesh" />
-<img align="left" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs?username=72umesh&show_icons=true&locale=en&layout=compact&title_color=f97316&text_color=ffffff&icon_color=0891b2&bg_color=000000" alt="72umesh" />
+<div align="center">
+  <a href="mailto:umeshpal8141@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/umeshkumarpal/">LinkedIn</a> •
+  <a href="https://x.com/UmeshPal8141">X (Twitter)</a> •
+  <a href="https://umeshpalportfolio.vercel.app/">My Portfolio</a>
 </div>
-
-<br clear="left"/>
-
-###  A Bit About Me
-
-I love building **small, practical tools** that solve real everyday problems—like SwiftFlow, which fixes bookmark frustrations without any tracking or accounts. WidgetHub grew from personal experiments into a reusable component showcase. Always iterating, learning, and shipping!
-
-###  Let's Connect & Collaborate
-
-I'm excited about new opportunities in **Frontend**, **Full-Stack**, **UI**, or **Software Engineering** roles. Open to collaborations, feedback on my projects (especially SwiftFlow), or just chatting about React/Next.js/TypeScript!
-
-Reach out anytime:
--  Email: umeshpal8141@gmail.com
--  LinkedIn: [linkedin.com/in/umeshkumarpal](https://www.linkedin.com/in/umeshkumarpal/)
--  X: [UmeshPal8141](https://x.com/UmeshPal8141)
--  Portfolio: [umeshpalportfolio.vercel.app](https://umeshpalportfolio.vercel.app/)
-
-Looking forward to hearing from you! 
